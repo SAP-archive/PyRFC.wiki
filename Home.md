@@ -1,1 +1,3 @@
-Welcome to the PyRFC wiki!
+Please find the documentation on
+
+http://sap.github.io/PyRFC
